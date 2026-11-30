@@ -1,0 +1,3 @@
+intersystems-irispython
+sentence-transformers
+streamlit
